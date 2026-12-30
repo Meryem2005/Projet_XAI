@@ -1,0 +1,2 @@
+"""ROLE : Paquet des commandes.
+"""
